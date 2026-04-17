@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Klebson</title>
+  <link rel="shortcut icon" href="img/iconsTech.ico" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+  <header class="header">
+    <h1>Klebson Santos</h1>
+    <p>Frontend Developer</p>
+  </header>
+
+
+
+
+
+  <section class="hero">
+    <div class="texto-inicio">
+      <h2>Construindo interfaces modernas e performáticas</h2>
+      <p>Especializado em React, JS e experiências digitais.</p>
+      <a href="#projetos" class="btn">Ver Projetos</a>
+    </div>
+    <div class="imagem">
+      <img src="./img/Foto-Perfil.jpeg" alt="foto-perfil">
+    </div>
+
+  </section>
+
+  <section class="sobre">
+    <h2>Sobre mim</h2>
+    <p id="P-Sobre">
+      Desenvolvedor focado em criar interfaces modernas, responsivas e com ótima experiência de usuário.
+    </p>
+  </section>
+
+
+
+  <section id="habilidades" class="skills-section">
+    <div class="container">
+      <h2 class="section-title">Minhas Tecnologias</h2>
+
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-icon html-icon">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5">
+          </div>
+          <h3>HTML5</h3>
+          <p>Estruturação.</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon css-icon">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3">
+          </div>
+          <h3>CSS3</h3>
+          <p>Personalização e WEB.</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon js-icon">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+              alt="JavaScript">
+          </div>
+          <h3>JavaScript</h3>
+          <p>Lógica de programação.</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon react-icon">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React">
+          </div>
+          <h3>React</h3>
+          <p>Criação de componentes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!--PROJETOS -->
+  <section id="projetos" class="projetos">
+    <h2 id="projeto-nome">Meus Projetos</h2>
+
+    <div class="projeto-grid">
+      <div class="card"
+        onclick="abrirModal('Projeto PET', 'Desenvolvi uma plataforma digital para uma ONG com o objetivo de facilitar a captação de doações.', './img/ProjetoCao.jpg', 'HTML5, CSS3 e JavaScript')">
+        <div class="img-box">
+          <img class="projeto-foto" src="./img/ProjetoCao.jpg" alt="PET">
+        </div>
+        <div class="card-info">
+          <h3>Projeto PET</h3>
+          <p>Adoção de animais</p>
+        </div>
+      </div>
+
+      <div class="card"
+        onclick="abrirModal('E-Commerce', 'Fiz esse projeto como simulação de uma loja virtual.', './img/ProjetoLoja.jpg', 'HTML5, CSS3')">
+        <div class="img-box">
+          <img class="projeto-foto" src="./img/ProjetoLoja.jpg" alt="Loja">
+        </div>
+        <div class="card-info">
+          <h3>E-Commerce</h3>
+          <p>Loja Online</p>
+        </div>
+      </div>
+
+      <div class="card"
+        onclick="abrirModal('Dashboard Pessoal', 'Interface que eu desenvolvi para me ajudar a controlar meus gastos.', './img/Dashboard-Fin.jpg', 'JavaScript, HTML5, CSS3')">
+        <div class="img-box">
+          <img class="projeto-foto" src="./img/Dashboard-Fin.jpg" alt="Dashboard">
+        </div>
+        <div class="card-info">
+          <h3>Dashboard</h3>
+          <p>Finanças Pessoais</p>
+        </div>
+      </div>
+
+      <div class="card"
+        onclick="abrirModal('Projeto CRM', 'Projeto de simulação de um gerenciador cliente.', './img/CRM.jpeg', 'JavaScript, HTML5, CSS3')">
+        <div class="img-box">
+          <img class="projeto-foto" src="./img/CRM.jpeg" alt="CRM">
+        </div>
+        <div class="card-info">
+          <h3>Projeto CRM</h3>
+          <p>Gestão de cliente</p>
+        </div>
+      </div>
+
+      <div class="card"
+        onclick="abrirModal('Loja de café', 'Projeto que fiz para simular uma loja de café.', './img/ProjetoCafe.jpeg', 'HTML5, CSS3')">
+        <div class="img-box">
+          <img class="projeto-foto" src="./img/ProjetoCafe.jpeg" alt="CRM">
+        </div>
+        <div class="card-info">
+          <h3>Loja Virtual de Café</h3>
+          <p>E-commerce</p>
+        </div>
+      </div>
+
+
+
+    </div>
+
+    <div id="modal-projeto" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="fecharModal()">&times;</span>
+        <div class="modal-body">
+          <img id="modal-img" src="" alt="">
+          <div class="modal-text">
+            <h2 id="modal-titulo"></h2>
+            <p id="modal-descricao"></p>
+            <small id="modal-techs"></small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!--WhatsApp-->
+  <section class="contato">
+    <h2>Fale comigo</h2>
+    <p>Me mande uma mensagem direto no WhatsApp</p>
+
+    <form id="formContato">
+      <input type="text" id="nome" placeholder="Seu nome" required>
+      <input type="email" id="email" placeholder="Seu email" required>
+      <textarea id="mensagem" placeholder="Sua mensagem" required></textarea>
+
+      <button id="enviar-msg" type="submit">Enviar para WhatsApp</button>
+    </form>
+  </section>
+
+
+
+
+  <section class="contato">
+    <h2>Contato</h2>
+    <p>Email: Klebsonsantos-ba@outlook.com</p>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 - Klebson Santos</p>
+
+    <div class="social-icons">
+      <a href="https://github.com/KlebsonJesus?tab=followers" target="_blank">
+        <i class="fab fa-github"></i>
+      </a>
+
+      <a href="https://www.linkedin.com/in/klebson-bispo-53784022a/" target="_blank">
+        <i class="fab fa-linkedin"></i>
+      </a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
